@@ -62,7 +62,7 @@ The players must complete the specified number of laps. Once every player has fi
 
 ###Drifting
 
-When a player drives around the corner they have the option to drift around by tapping the break and spinning the back end around. This drift will the be detected and the player will be awarded with a small boost when exiting the corner.
+When a player drives around a corner they have the option to drift around it by tapping the break and spinning the back end around. This drift will then be detected and the player will be awarded with a small boost when exiting the corner.
 Each corner will have a marker post showing the apex of the corner. The closer the front bumper gets to the apex of the corner the higher the boost rewarded. If the players front bumper surpasses the apex of the corner (knocks over the marker) then they will not be rewarded.
 
 
