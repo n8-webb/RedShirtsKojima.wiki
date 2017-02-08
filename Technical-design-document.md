@@ -2,7 +2,7 @@
 
 ##Game mode Summary
 
-Up to four players race timed laps around the Kojima Drive islands. Players can use drafting and drifting to gain an advantage on other players. Each player must pass through all of the checkpoints on the course in the correct order. If a player misses a checkpoint they must go back and drive through it. 
+Up to four players race timed laps around the Kojima Drive islands. Players can use drafting and drifting to gain an advantage on other players. Each player must pass through all of the checkpoints on the course in the correct order. If a player misses a checkpoint they must go back and drive through it. The winner is the player that completes the race in the shortest time.
 
 
 ##Development Overview
