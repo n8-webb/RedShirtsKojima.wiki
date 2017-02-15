@@ -82,22 +82,6 @@ These hazards will knock the player from the track and require them to reset the
 
 ##Game Objects and Logic
 
-###Object
-Description
-
-
-##Data Management and Flow
-
-How will data be taken from an already running game. How will data be stored during the game. How will race results be fed back to the gamemode manager
-
-##User Interface
-
-###Mini map
-Description
-
-###Individual Split Screens
-Player position in race
-
-
-##Technical Risk
-What are any technical risks
+###Checkpoints
+Checkpoints will have three modes: Start, Waypoint and Finish.
+_(more to be added)_
