@@ -29,6 +29,9 @@ The hardware being used to develop the gamemode will primarily be Windows comput
 Development will be done using [Unity 5.4.3f](https://unity3d.com/get-unity/download/archive) and [Visual Studio 2015](https://www.visualstudio.com/vs/) or newer. Visual studio will be under a Student licence.
 3D assets will be created using [Autodesk 3ds Max 2015](http://www.autodesk.com/education/free-software/3ds-max) or newer. 3ds Max will be under a Student licence. 
 
+We will be using a combination of Tortoise Git and Github Desktop for working with the git repository. 
+
+
 ###External Code
 
 No external assests are planned to be used for this gamemode
